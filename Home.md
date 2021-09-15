@@ -1,3 +1,5 @@
+**Objeto:** Crear un calendario para un torneo deportivo.
+
 | Código| Requerimiento | Descripción | 
 |-------------------------|--------------------------------|-------------------------| 
 | RQ01 | Cantidad de equipos a jugar          | Digita la cantidad de equipos que van a ingresar al torneo | 
