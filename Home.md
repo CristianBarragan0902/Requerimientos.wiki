@@ -2,13 +2,13 @@
 
 | Código| Requerimiento | Descripción | 
 |-------------------------|--------------------------------|-------------------------| 
-| RQ01 | Cantidad de equipos a jugar          | Digita la cantidad de equipos que van a ingresar al torneo | 
-| RQ02 | Información de equipo                | Cantidad y nombres de los jugadores, categoría de cada equipo | 
-| RQ03 | Añadir equipo                        | Añade un equipo que cumpla con los requisitos del torneo |
-| RQ04 | Eliminar Equipo                      | Elimina algún equipo que sea expulsado |
-| RQ07 | Modificación de equipo               | Modifica un equipo si algún jugador no puede participar o fue expulsado de l torneo| 
-| RQ05 | Fechas de los encuentros             | Organiza los equipos de la misma categoría y los enfrenta de forma aleatoria| 
-| RQ06 | Calcificación de equipos             | Muestra el equipo que gano en cada uno de los enfrentamientos que pasa a la siguiente ronda|
+| RQ01 | Cantidad de equipos a jugar          | El organizador del torneo ingresa la cantidad de equipos que van a participar en el torneo | 
+| RQ02 | Información de equipo                | El coach de cada equipo ingresa nombres y dorsales de los jugadores, y a la categoría que van a ingresar | 
+| RQ03 | Añadir equipo                        | El organizador añade la información del equipo para organizar las fechas de encuentros |
+| RQ04 | Eliminar Equipo                      | El organizador puede eliminar algún equipo en caso de expulsión o e arrepienten de participar |
+| RQ07 | Modificación de equipo               | El organizador puede modificar un equipo si algún jugador no puede participar, fue expulsado de l torneo o ingreso la información mal | 
+| RQ05 | Fechas de los encuentros             | El sistema organiza los equipos de la misma categoría y los enfrenta de forma aleatoria| 
+| RQ06 | Calcificación de equipos             | Muestra el equipo que gano en cada uno de los enfrentamientos que pasa a la siguiente ronda, mostrando contrincante, fecha y hora del encuentro|
 
  Desarrollador | Cliente| 
  |-------------------------|--------------------------------|
