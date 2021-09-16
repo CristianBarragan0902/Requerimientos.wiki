@@ -1,4 +1,8 @@
-**Objeto:** Crear un calendario para un torneo deportivo.
+**Objeto:** Aplicativo para organizar un calendario deportivo.
+
+ Desarrollador | Cliente| 
+ |-------------------------|--------------------------------|
+|Cristian Daniel Barrgan Cruz| Daniel Fernando Valencia Chapeta|
 
 | Código| Requerimiento | Descripción | 
 |-------------------------|--------------------------------|-------------------------| 
@@ -10,9 +14,7 @@
 | RQ05 | Fechas de los encuentros             | El sistema organiza los equipos de la misma categoría y los enfrenta de forma aleatoria| 
 | RQ06 | Calcificación de equipos             | Muestra el equipo que gano en cada uno de los enfrentamientos que pasa a la siguiente ronda, mostrando contrincante, fecha y hora del encuentro|
 
- Desarrollador | Cliente| 
- |-------------------------|--------------------------------|
-|Cristian Daniel Barrgan Cruz| Daniel Fernando Valencia Chapeta|
+
 
 
 
