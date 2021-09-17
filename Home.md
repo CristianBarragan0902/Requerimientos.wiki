@@ -7,7 +7,7 @@
 | Código| Requerimiento | Descripción | 
 |-------------------------|--------------------------------|-------------------------| 
 | RQ01 | Cantidad de equipos a jugar          | El organizador del torneo ingresa la cantidad de equipos que van a participar en el torneo | 
-| RQ02 | Información de equipo                | El coach da un listado del equipo donde están nombres y dorsales de los jugadores, y a la categoría que van a ingresar, para que el organizador pueda ingresar la información | 
+| RQ02 | Información de equipo                | El organizador ingresara nombres y dorsales de los jugadores, y a la categoría del equipo | 
 | RQ03 | Añadir equipo                        | El organizador añade la información del equipo para organizar las fechas de encuentros |
 | RQ04 | Eliminar Equipo                      | El organizador puede eliminar algún equipo en caso de expulsión o e arrepienten de participar |
 | RQ07 | Modificación de equipo               | El organizador puede modificar un equipo si algún jugador no puede participar, fue expulsado de l torneo o ingreso la información mal | 
