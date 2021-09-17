@@ -10,9 +10,9 @@
 | RQ02 | Información de equipo                | El organizador ingresara nombres y dorsales de los jugadores, y a la categoría del equipo | 
 | RQ03 | Añadir equipo                        | El organizador añade la información del equipo para organizar las fechas de encuentros |
 | RQ04 | Eliminar Equipo                      | El organizador puede eliminar algún equipo en caso de expulsión o e arrepienten de participar |
-| RQ07 | Modificación de equipo               | El organizador puede modificar un equipo si algún jugador no puede participar, fue expulsado de l torneo o ingreso la información mal | 
-| RQ05 | Fechas de los encuentros             | El sistema organiza los equipos de la misma categoría y los enfrenta de forma aleatoria| 
-| RQ06 | Calcificación de equipos             | Muestra el equipo que gano en cada uno de los enfrentamientos que pasa a la siguiente ronda, mostrando contrincante, fecha y hora del encuentro|
+| RQ05 | Modificación de equipo               | El organizador puede modificar un equipo si algún jugador no puede participar, fue expulsado de l torneo o ingreso la información mal | 
+| RQ06 | Fechas de los encuentros             | El sistema organiza los equipos de la misma categoría y los enfrenta de forma aleatoria| 
+| RQ07 | Calcificación de equipos             | Muestra el equipo que gano en cada uno de los enfrentamientos que pasa a la siguiente ronda, mostrando contrincante, fecha y hora del encuentro|
 
 
 
