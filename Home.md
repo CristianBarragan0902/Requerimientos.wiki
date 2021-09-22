@@ -6,6 +6,7 @@
 
 | Código| Requerimiento | Descripción | 
 |-------------------------|--------------------------------|-------------------------| 
+| RQ01 | Cantidad personas que van a jugar          | El organizador especifica cuantas personas van a participar por equipo para saber si solitario, dúos o equipos| 
 | RQ01 | Cantidad de equipos a jugar          | El organizador del torneo ingresa la cantidad de equipos que van a participar en el torneo | 
 | RQ02 | Información de equipo                | El organizador ingresara nombres y dorsales de los jugadores, y a la categoría del equipo | 
 | RQ03 | Añadir equipo                        | El organizador añade la información del equipo para organizar las fechas de encuentros |
