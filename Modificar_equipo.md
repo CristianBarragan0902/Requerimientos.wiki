@@ -1,0 +1,11 @@
+|Campo | Información|
+|------|------------|
+|Autor |Cristian Daniel Barragan Cruz|
+|Nombre | Modificar Equipo|
+|Descripción |El organizador puede modificar un equipo si algún jugador no puede participar, fue expulsado del torneo o ingreso la información mal|
+|Datos de entrada| Nombre_equipo, Nombre_jugador, Dorsal_jugador|
+|Datos De salida| Nombre_equipo, Nombre_jugador, Dorsal_jugador |
+|Actor | Administrador|
+|Requerimiento base| RQ06|
+|Pre condición | coincidir el nombre del equipo|
+|Post condición| Muestra en mensaje: "Se modifico Correctamente"|
