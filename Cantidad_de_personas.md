@@ -9,4 +9,4 @@
 |Requerimiento base| RQ01|
 |Pre condición | No debe haber un torneo vigente|
 |Post condición| Se tiene en cuenta la cantidad de personas para saber cuantos van por equipo|
-|mockup|[![Cantidad-de-jugadores.png](https://i.postimg.cc/TwMHcmGg/Cantidad-de-jugadores.png)](https://postimg.cc/Mc5D6nnp)|
+|mockup|[![Cantidad-de-jugadores.png](https://i.postimg.cc/02KvZG1H/Cantidad-de-jugadores.png)](https://postimg.cc/2VYgSZ64)|
