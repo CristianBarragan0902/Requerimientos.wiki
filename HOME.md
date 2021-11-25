@@ -11,8 +11,6 @@ Aplicación stan alone, con lenguaje de programación en java, base de datos sql
  |-------------------------|--------------------------------|
 |JDK| 1.8 o superior|
 # FASE DE ANALISIS
-## Gestión de inventario para tiendas de barrio
-
 * [Inicio](Home)
 #### Análisis 
 * [Casos de uso](CASOS-DE-USO)
