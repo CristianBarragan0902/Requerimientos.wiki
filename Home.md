@@ -12,7 +12,7 @@ Aplicacion stan alone, con lenguaje de programacion en java, base de datos sqlit
 |JDK| 1.8 o superior|
 # FASE DE ANALISIS
 
-- Requisitos
+- Requisitos ((https://github.com/CristianBarragan0902/Requerimientos/wiki/Requisitos))
 - Requerimientos
 - Casos de uso
 
