@@ -11,6 +11,9 @@ Aplicacion stan alone, con lenguaje de programacion en java, base de datos sqlit
  |-------------------------|--------------------------------|
 |JDK| 1.8 o superior|
 # FASE DE ANALISIS
+Requisitos
+Requerimientos
+Casos de uso
 
 
 
