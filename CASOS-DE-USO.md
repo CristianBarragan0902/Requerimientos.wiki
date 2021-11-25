@@ -1,6 +1,6 @@
 | Caso de uso | Descripción | Prioridad |
 |-------------|-------------|-----------|
-|CU01|Cantidad de personas| Alto|
+|[CU01](Cantidad_de_personas)|Cantidad de personas| Alto|
 |CU02|Cantidad de equipos| Alto|
 |CU03|Informacion de equipo| Medio|
 |CU04|Añadir equipo| Medio|
