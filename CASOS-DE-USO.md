@@ -1,1 +1,11 @@
-Casos de uso
+| Caso de uso | Descripción | Prioridad |
+|-------------|-------------|-----------|
+|CU01|
+|CU02|
+|CU03|
+|CU04|
+|CU05|
+|CU06|
+|CU07|
+|CU08|
+|CU09|
