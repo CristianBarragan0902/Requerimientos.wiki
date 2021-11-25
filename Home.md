@@ -6,15 +6,15 @@
  |-------------------------|--------------------------------|
 |Cristian Daniel Barragan Cruz| Daniel Fernando Valencia Chapeta|
 
-Aplicacion stan alone, con lenguaje de programacion en java, base de datos sqlite y utilizando la metodologia en cascada.
- Requerido | Version | 
+Aplicación stan alone, con lenguaje de programación en java, base de datos sqlite y utilizando la metodología en cascada.
+ Requerido | Versión | 
  |-------------------------|--------------------------------|
 |JDK| 1.8 o superior|
 # FASE DE ANALISIS
 
-- Requisitos ((https://github.com/CristianBarragan0902/Requerimientos/wiki/Requisitos))
-- Requerimientos
-- Casos de uso
+- REQUISITOS
+- REQUERIMIENTOS
+- CASOS DE USO
 
 
 
