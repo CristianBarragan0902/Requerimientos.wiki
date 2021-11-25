@@ -36,10 +36,6 @@ Aplicación stan alone, con lenguaje de programación en java, base de datos sql
 * [URL Producción](URL_Producción)
 * [Acta de entrega](Acta_De_Entrega)
 
-   - [Requisitos](https://github.com/CristianBarragan0902/Requerimientos/wiki/Requisitos)
-   - [Requerimientos](https://github.com/CristianBarragan0902/Requerimientos/wiki/Requisitos)
-   - [Casos de uso](https://github.com/CristianBarragan0902/Requerimientos/wiki/Requisitos)
-
 
 
 
