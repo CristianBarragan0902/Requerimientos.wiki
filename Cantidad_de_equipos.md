@@ -9,4 +9,4 @@
 |Requerimiento base| RQ02|
 |Pre condición | Debe ser un valor mayor a 4 |
 |Post condición| Se tiene en cuenta para saber cuantos equipos van a participar en el torneo y agendar los enfrentamientos|
-|Mockup|[![Cantidad-de-jugadores.png](https://i.postimg.cc/Dz8PbzXs/Cantidad-de-jugadores.png)](https://postimg.cc/hJRdkcMP)|
+|Mockup|[![cantidad-de-equipos.png](https://i.postimg.cc/d1nQPJ5H/cantidad-de-equipos.png)](https://postimg.cc/MMMJ1J2V)|
