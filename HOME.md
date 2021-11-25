@@ -11,6 +11,30 @@ Aplicación stan alone, con lenguaje de programación en java, base de datos sql
  |-------------------------|--------------------------------|
 |JDK| 1.8 o superior|
 # FASE DE ANALISIS
+## Gestión de inventario para tiendas de barrio
+
+* [Inicio](Home)
+#### Análisis 
+* [Casos de uso](CASOS-DE-USO)
+* [Requisitos](Requisitos)
+* [Requerimientos](Requerimientos)
+
+#### Diseño
+* [Mockup](Mock_up)
+* [Modelo Conceptual](Modelo_Conceptual)
+* [Diagrama de clases](Diagrama_De_Clases)
+* [Plan de pruebas](Plan_De_Pruebas)
+* [Modelo persistencia](Modelo_persistencia)
+* [Mapa de navegación](Mapa_De_Navegación)
+
+#### Construcción
+* [URL de la entrega](URL_De_La_Entrega)
+* [Pruebas](Resultado_De_Ejecución_De_Pruebas)
+* [URL ajustes pruebas](Ajustes_Pruebas)
+
+#### Implementación 
+* [URL Producción](URL_Producción)
+* [Acta de entrega](Acta_De_Entrega)
 
    - [Requisitos](https://github.com/CristianBarragan0902/Requerimientos/wiki/Requisitos)
    - [Requerimientos](https://github.com/CristianBarragan0902/Requerimientos/wiki/Requisitos)
