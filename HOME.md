@@ -12,9 +12,9 @@ Aplicación stan alone, con lenguaje de programación en java, base de datos sql
 |JDK| 1.8 o superior|
 # FASE DE ANALISIS
 
-   - [requisitos](https://github.com/CristianBarragan0902/Requerimientos/wiki/Requisitos)
-   - REQUERIMIENTOS
-- CASOS DE USO
+   - [Requisitos](https://github.com/CristianBarragan0902/Requerimientos/wiki/Requisitos)
+   - [Requerimientos](https://github.com/CristianBarragan0902/Requerimientos/wiki/Requisitos)
+   - [Casos de uso](https://github.com/CristianBarragan0902/Requerimientos/wiki/Requisitos)
 
 
 
