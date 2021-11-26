@@ -9,3 +9,4 @@
 |Requerimiento base| RQ04|
 |Pre condición | Debe estar vacia la base de datos|
 |Post condición| Mostrar la informacion del equipo|
+|Mockup| [![A-adir-equipo.png](https://i.postimg.cc/vBFr4wwt/A-adir-equipo.png)](https://postimg.cc/yJjgG5dD)| 
