@@ -9,3 +9,4 @@
 |Requerimiento base| RQ06|
 |Pre condición | coincidir el nombre del equipo|
 |Post condición| Muestra en mensaje: "Se modifico Correctamente"|
+|mockup| [![Modicar-Equipo.png](https://i.postimg.cc/xTz9Pwwz/Modicar-Equipo.png)](https://postimg.cc/GHb0L5hL)|
