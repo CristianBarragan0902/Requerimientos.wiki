@@ -6,7 +6,7 @@
  |-------------------------|--------------------------------|
 |Cristian Daniel Barragan Cruz| Daniel Fernando Valencia Chapeta|
 
-Aplicación stan alone, con lenguaje de programación en java, base de datos sqlite y utilizando la metodología en cascada.
+Aplicación stan alone, con lenguaje de programación en java.
  Requerido | Versión | 
  |-------------------------|--------------------------------|
 |JDK| 1.8 o superior|
