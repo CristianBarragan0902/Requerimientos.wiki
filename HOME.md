@@ -19,20 +19,11 @@ Aplicación stan alone, con lenguaje de programación en java, base de datos sql
 
 #### Diseño
 * [Mockup](Mock_up)
-* [Modelo Conceptual](Modelo_Conceptual)
-* [Diagrama de clases](Diagrama_De_Clases)
-* [Plan de pruebas](Plan_De_Pruebas)
-* [Modelo persistencia](Modelo_persistencia)
-* [Mapa de navegación](Mapa_De_Navegación)
 
 #### Construcción
-* [URL de la entrega](URL_De_La_Entrega)
-* [Pruebas](Resultado_De_Ejecución_De_Pruebas)
-* [URL ajustes pruebas](Ajustes_Pruebas)
+* [URL de la entrega](https://github.com/CristianBarragan0902/Requerimientos/wiki/Cantidad_de_personas)
+* [URL ajustes pruebas](https://github.com/CristianBarragan0902/Requerimientos/wiki/HOME/_edit)
 
-#### Implementación 
-* [URL Producción](URL_Producción)
-* [Acta de entrega](Acta_De_Entrega)
 
 
 
