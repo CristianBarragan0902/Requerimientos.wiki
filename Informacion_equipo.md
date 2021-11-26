@@ -9,3 +9,4 @@
 |Requerimiento base| RQ03|
 |Pre condición | Tener toda la información del equipo|
 |Post condición| Ver la información del equipo |
+|mockup| [![Informacion-de-equipo.png](https://i.postimg.cc/Dw08FjHf/Informacion-de-equipo.png)](https://postimg.cc/CRyFsNw9)|
