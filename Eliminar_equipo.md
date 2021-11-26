@@ -9,3 +9,4 @@
 |Requerimiento base| RQ05|
 |Pre condición | coincidir el nombre del equipo con alguno que este guardado en la base de datos|
 |Post condición| Muestra en mensaje: "Gracias Por participar"|
+|mockup|[![Eliminar-equipo.png](https://i.postimg.cc/yYFwx7qv/Eliminar-equipo.png)](https://postimg.cc/GHmMSwmy)|
