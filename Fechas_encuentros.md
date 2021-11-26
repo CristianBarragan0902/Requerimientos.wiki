@@ -9,4 +9,4 @@
 |Requerimiento base| RQ07|
 |Pre condición | Haber ingresado la información de todos los equipos|
 |Post condición| La cantidad de equipos en su debido enfrentamiento y fecha del partido|
-|Mockup|[![Fecha.png](https://i.postimg.cc/zXB8sZZv/Fecha.png)](https://postimg.cc/8sq2vYCg)|
+|Mockup|[![Fecha.png](https://i.postimg.cc/J0WCY0VH/Fecha.png)](https://postimg.cc/FdG679Kh)|
