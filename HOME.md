@@ -21,7 +21,7 @@ Aplicación stan alone, con lenguaje de programación en java, base de datos sql
 * [Mockup](Mock_up)
 
 #### Construcción
-* [URL de la entrega](https://github.com/CristianBarragan0902/Requerimientos/wiki/Cantidad_de_personas)
+* [URL de la entrega](https://github.com/CristianBarragan0902/Requerimientos/wiki)
 * [URL ajustes pruebas](https://github.com/CristianBarragan0902/Requerimientos/wiki/HOME/_edit)
 
 
