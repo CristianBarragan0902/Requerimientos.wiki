@@ -1,2 +1,2 @@
 Diagrama de clases
-[![Diagrama-de-clases-Calendario-Deportivo.png](https://i.postimg.cc/650V2rLj/Diagrama-de-clases-Calendario-Deportivo.png)](https://postimg.cc/gnxL1678)
+[![Diagrama-de-clases-Calendario-Deportivo.png](https://i.postimg.cc/9QwGx6HS/Diagrama-de-clases-Calendario-Deportivo.png)](https://postimg.cc/hXgzv3jb)
