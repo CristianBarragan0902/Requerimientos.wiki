@@ -19,6 +19,7 @@ Aplicación stan alone, con lenguaje de programación en java.
 
 #### Diseño
 * [Mockup](Mock_up)
+* [Diagrama De Clases](Diagrama_Clases)
 
 #### Construcción
 * [URL de la entrega](https://github.com/CristianBarragan0902/Requerimientos/wiki)
